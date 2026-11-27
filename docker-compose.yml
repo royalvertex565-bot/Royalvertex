@@ -1,0 +1,63 @@
+# VoiceStudio (https://voicestudio.sh) — self-hosted setup for Royalvertex
+# Upstream: https://github.com/debpalash/voicestudio  (AGPL-3.0)
+#
+# Start with ./scripts/setup.sh, or manually:
+#   docker compose --profile cpu  up -d    # CPU
+#   docker compose --profile gpu  up -d    # NVIDIA GPU (needs NVIDIA Container Toolkit)
+#   docker compose --profile rocm up -d    # AMD GPU (ROCm)
+#
+# Settings come from .env (copy .env.example). The UI is at http://localhost:${VOICESTUDIO_PORT:-3900}
+
+x-common: &common
+  restart: unless-stopped
+  ports:
+    - "${VOICESTUDIO_BIND:-127.0.0.1}:${VOICESTUDIO_PORT:-3900}:3900"
+  volumes:
+    - voicestudio-data:/app/omnivoice_data
+  environment:
+    HF_HOME: /app/omnivoice_data/huggingface
+    HF_TOKEN: ${HF_TOKEN:-}
+    OMNIVOICE_DATA_DIR: /app/omnivoice_data
+    PYTHONPATH: /app/backend
+    PYTHONUNBUFFERED: "1"
+    OMNIVOICE_SERVER_MODE: "1"
+    OMNIVOICE_ANALYTICS_DISABLED: ${OMNIVOICE_ANALYTICS_DISABLED:-1}
+    OMNIVOICE_API_KEY: ${OMNIVOICE_API_KEY:?Set OMNIVOICE_API_KEY in .env (run ./scripts/setup.sh)}
+  healthcheck:
+    test: ["CMD", "curl", "-sf", "http://localhost:3900/health"]
+    interval: 30s
+    timeout: 10s
+    retries: 3
+    start_period: 180s
+
+services:
+  voicestudio:
+    <<: *common
+    image: ghcr.io/debpalash/voicestudio:${VOICESTUDIO_TAG:-stable}
+    container_name: voicestudio
+    profiles: ["cpu"]
+
+  voicestudio-gpu:
+    <<: *common
+    image: ghcr.io/debpalash/voicestudio:${VOICESTUDIO_TAG:-stable}
+    container_name: voicestudio-gpu
+    profiles: ["gpu"]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+  voicestudio-rocm:
+    <<: *common
+    image: ghcr.io/debpalash/voicestudio:${VOICESTUDIO_TAG:-stable}-rocm
+    container_name: voicestudio-rocm
+    profiles: ["rocm"]
+    devices:
+      - /dev/kfd
+      - /dev/dri
+
+volumes:
+  voicestudio-data:
