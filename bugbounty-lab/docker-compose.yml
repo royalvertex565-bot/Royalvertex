@@ -1,0 +1,33 @@
+# Local, intentionally vulnerable practice targets.
+# Every port binds to 127.0.0.1 only: these apps are insecure on purpose and
+# must never be reachable from your LAN or the internet.
+#
+#   docker compose up -d      # start all labs
+#   docker compose down       # stop them
+#
+# Port 8080 is left free for Burp's proxy listener.
+
+services:
+  juice-shop:
+    image: bkimminich/juice-shop:latest
+    container_name: lab-juice-shop
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+
+  dvwa:
+    image: vulnerables/web-dvwa:latest
+    container_name: lab-dvwa
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8082:80"
+
+  webgoat:
+    image: webgoat/webgoat:latest
+    container_name: lab-webgoat
+    restart: unless-stopped
+    environment:
+      TZ: UTC
+    ports:
+      - "127.0.0.1:8081:8080"   # WebGoat  -> http://127.0.0.1:8081/WebGoat
+      - "127.0.0.1:9090:9090"   # WebWolf  -> http://127.0.0.1:9090/WebWolf

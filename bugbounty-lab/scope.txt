@@ -1,0 +1,8 @@
+# Authorized targets for this lab. Anything not listed here is OUT OF SCOPE.
+# Local Docker labs (docker-compose.yml)
+http://127.0.0.1:3000       # OWASP Juice Shop
+http://127.0.0.1:8082       # DVWA
+http://127.0.0.1:8081       # OWASP WebGoat
+http://127.0.0.1:9090       # WebWolf (WebGoat helper)
+# Hosted labs you are explicitly permitted to attack
+https://*.web-security-academy.net   # PortSwigger Web Security Academy lab instances only
