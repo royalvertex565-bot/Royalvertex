@@ -82,3 +82,70 @@ rising to a low sustained note.
   If your tool takes reference images, use the same frame of Arjun and Meera in every clip.
 - If the clips need to feel shorter, cut 0.5s from the tail of Clip 1 so the train horn
   carries over the cut.
+
+---
+
+# Scene 2 (15–30s): The Agent → Meera Boards
+
+Same **Style + character block** as before. Add these two characters to it:
+
+```
+- THE AGENT: man in his 40s whose face is NEVER shown clearly: always in shadow, cut off by the
+  frame, or out of focus. Cream half-sleeve shirt, white mundu, a thick gold chain, a heavy gold
+  ring with a red stone on his right hand, an expensive smartphone. Smooth, friendly voice.
+- MEERA (undercover): same face as Meera, now in plain clothes: faded maroon churidar with a
+  dark dupatta, hair in a loose plait, a small sling bag, a tiny earpiece hidden by the dupatta.
+```
+
+---
+
+## Clip 3 (15–22s): The offer on the train
+
+```
+[Paste STYLE + CHARACTERS here]
+
+SCENE: Night, inside a moving Indian Railways sleeper coach. Blue berths, dim yellow lights
+swaying, rain streaking the barred window, orange station lights streaking past outside.
+
+ACTION: Arjun sits by the window, backpack on his lap. The Agent sits opposite him; we see
+only his chest, the gold chain, and the ringed hand sliding a glossy "Gulf job" brochure across
+to Arjun. Close-up on Arjun's face: hopeful, a little unsure. The Agent leans in, face still in
+shadow.
+AGENT (Malayalam, warm, persuasive): "ദുബായിൽ നല്ല ജോലി ഉണ്ട്, മോനേ... പാസ്പോർട്ട് മാത്രം മതി."
+(pronounced "Dubai-il nalla joli undu, mone... passport mathram mathi.")
+Arjun's phone lights up beside him showing "Amma" calling. The Agent's ringed hand gently
+turns the phone face down. Arjun hesitates, then slowly unzips his backpack for his passport.
+
+AUDIO: Rhythmic train wheels on the tracks, rain on the window, the phone buzzing softly then
+stopping, tense strings pulsing low. Only the Agent speaks.
+```
+
+**Cut** ✂
+
+---
+
+## Clip 4 (22–30s): Meera boards
+
+```
+[Paste STYLE + CHARACTERS here]
+
+SCENE: Night, rain. A small Kerala station platform lit by the same orange sodium lamps; the
+same blue train slows to a halt, its windows lit.
+
+ACTION: Low angle on wet platform tiles as Meera, undercover, steps through the puddles to the
+coach door, dupatta pulled over her head against the rain. She climbs in. Inside, she walks
+slowly down the aisle, eyes scanning the berths. Her POV: across the coach, the Agent's ringed
+hand with the red-stone ring resting on Arjun's shoulder. She stops, turns her face slightly
+to the window as if looking out, and touches her hidden earpiece.
+MEERA (English, whispered, steady): "I see him. Coach S4... the new boy is with him."
+Final shot: in the dark window reflection, the Agent's shadowed head slowly turns toward her.
+Hard cut to black.
+
+AUDIO: Rain, train brakes hissing, a guard's whistle, the train lurching forward, strings
+building to a sharp, sudden stop on the cut to black.
+```
+
+## Tips for this scene
+- Keep the Agent's face hidden in every take; if the tool shows it, add "face hidden in
+  shadow, shot from chest down".
+- The ring with the red stone is the visual link between clips. Keep the same wording each time.
