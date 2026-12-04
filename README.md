@@ -60,3 +60,8 @@ survives updates. Back it up before deleting containers.
 VoiceStudio is AGPL-3.0. The default OmniVoice model weights are **non-commercial
 (CC-BY-NC)**. Check each model's licence in the Model Manager before client or paid work;
 commercial code licensing is available through [VoiceStudio Pro](https://voicestudio.sh/pro).
+
+## Productions
+
+- [`production/01-opening`](production/01-opening/README.md) — 15s Kerala backwaters opening:
+  shot prompts, narration (record in VoiceStudio), sound cues and an ffmpeg assembly script.
