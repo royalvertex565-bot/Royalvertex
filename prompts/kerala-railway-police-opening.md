@@ -1,0 +1,84 @@
+# Opening (0–15s): Platform Goodbye → The Evidence Board
+
+Two clips, each under 8s, for Veo or a similar text-to-video tool. Paste the **Style + character block** at the top of **both** prompts so the faces and look match from one clip to the next.
+
+---
+
+## Style + character block (reuse in every clip)
+
+```
+STYLE: Cinematic Malayalam crime thriller, photoreal, 35mm anamorphic lens, shallow depth of field,
+moody low-key lighting, teal-and-orange grade, light film grain, wet reflective surfaces,
+slow deliberate camera moves, 24fps, 16:9. No subtitles, no on-screen text, no logos or watermarks.
+
+CHARACTERS:
+- ARJUN: 22-year-old Malayali man, slim build, short wavy black hair, light stubble, warm brown skin.
+  Faded olive bomber jacket over a white t-shirt, dark jeans, worn black backpack on both shoulders.
+  Hopeful but nervous.
+- AMMA (Arjun's mother): early 50s Malayali woman, greying hair in a low bun, small red bindi,
+  off-white cotton saree with a thin maroon border, a dark shawl over her head against the rain.
+  Gentle, teary.
+- MEERA: Kerala Railway Police inspector, around 32, sharp features, black hair in a tight low bun,
+  khaki police uniform with sleeves rolled to the elbow, slim black-strap watch. Calm, intense,
+  intelligent.
+```
+
+---
+
+## Clip 1 (0–7s): Rainy platform goodbye
+
+```
+[Paste STYLE + CHARACTERS here]
+
+SCENE: Night, heavy monsoon rain at an old Kerala railway station. Weathered platform with
+red-oxide floor, cast-iron pillars, a rusted tiled roof dripping streams of water. A single
+sodium-vapour lamp glows deep orange, haze and raindrops crossing its light. A long blue
+Indian Railways passenger train waits beside the platform, its windows lit warm yellow,
+passengers' silhouettes inside.
+
+ACTION: Medium close shot. Amma hugs Arjun tightly, one hand on the back of his head; his
+backpack is on. She pulls back slightly, holds his face, eyes wet, and speaks.
+AMMA (Malayalam, soft, emotional, voice breaking): "മോനേ, എത്തിയാൽ ഉടനെ വിളിക്കണേ..."
+(pronounced "Mone, ethiyal udane vilikkane...")
+Arjun nods, squeezes her hand, turns and walks toward the train door. The camera slowly
+dollies back and up, widening to show the small figure of Amma alone under the orange lamp
+as Arjun reaches the lit train.
+
+AUDIO: Steady rain on the tin roof, water dripping, a distant train horn, low tense strings
+starting softly. Only Amma's line is spoken.
+```
+
+**Cut** ✂
+
+---
+
+## Clip 2 (7–15s): Meera at the evidence board
+
+```
+[Paste STYLE + CHARACTERS here]
+
+SCENE: Night. A cramped old Railway Police office: green-painted walls with peeling patches,
+a wooden desk with stacked case files, an old ceiling fan turning slowly, rain streaking the
+barred window, a cold tubelight flickering faintly plus one warm desk lamp.
+
+ACTION: Start behind Meera, over her shoulder, as she stands facing a large corkboard.
+Pinned on it: 12 passport-size photos of different missing young Indian men in a grid, each
+joined by taut red string to one blank photo outline at the centre marked with a big red
+question mark. Slow push in. The camera arcs to her side profile; desk-lamp light on her face,
+the board soft behind her. She narrows her eyes, jaw set, and speaks quietly to herself.
+MEERA (English, low, determined): "They all met the same agent... I'm going in."
+End on a tight shot of the red question mark.
+
+AUDIO: Rain against the window, ceiling fan creak, a faint train horn far away, tense strings
+rising to a low sustained note.
+```
+
+---
+
+## Tips
+- If the Malayalam line comes out wrong, keep only the romanised version in quotes and add
+  "spoken in Malayalam".
+- Make several takes of each clip and keep the one whose faces best match the character block.
+  If your tool takes reference images, use the same frame of Arjun and Meera in every clip.
+- If the clips need to feel shorter, cut 0.5s from the tail of Clip 1 so the train horn
+  carries over the cut.
