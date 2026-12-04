@@ -149,3 +149,62 @@ building to a sharp, sudden stop on the cut to black.
 - Keep the Agent's face hidden in every take; if the tool shows it, add "face hidden in
   shadow, shot from chest down".
 - The ring with the red stone is the visual link between clips. Keep the same wording each time.
+
+---
+
+# Scene 3 (30–45s): The Van → "This Is Not Your Case"
+
+Same **Style + character block** (with the Agent and undercover Meera). Time has jumped to
+**pre-dawn**: the rain has stopped, there is thick mist, and the light is cold blue mixed with the last orange lamps.
+
+---
+
+## Clip 5 (30–37s): The handover
+
+```
+[Paste STYLE + CHARACTERS here]
+
+SCENE: Pre-dawn, around 4:30am. A tiny rural Kerala railway station surrounded by tall coconut
+palms in thick white mist. Wet platform, one orange lamp still burning, cold blue sky. Beyond
+the station fence, a white Tempo Traveller van with fully tinted windows idles, headlights on,
+exhaust curling into the fog, number plate covered in mud.
+
+ACTION: Wide shot. The train sits at the platform. The Agent (face hidden, seen from behind)
+steps down, followed by Arjun with his backpack and two other nervous young men with cheap
+bags. The Agent's ringed hand on Arjun's back guides them through a gap in the fence toward
+the van. The van's side door slides open on darkness.
+Cut to a close shot behind a cast-iron pillar: Meera, undercover, half-hidden, holds her phone
+low and films them, breathing steadily, eyes locked on the van.
+
+AUDIO: Train engine idling, crows waking, crickets, distant temple bells, the heavy sliding
+door of the van. Tense strings pulse quietly. No dialogue.
+```
+
+**Cut** ✂
+
+---
+
+## Clip 6 (37–45s): The call
+
+```
+[Paste STYLE + CHARACTERS here]
+
+SCENE: Same misty pre-dawn station, now empty.
+
+ACTION: The van's side door slams shut and it pulls away, red tail-lights fading into the fog.
+Meera steps out from behind the pillar to follow, and her phone vibrates in her hand: an
+incoming call, unknown number. She freezes, then lifts it to her ear. Tight close-up on her face.
+AGENT (Malayalam, on the phone, calm, almost amused): "മീര മാഡം... ഇത് നിങ്ങളുടെ കേസ് അല്ല."
+(pronounced "Meera madam... ithu ningalude case alla.")
+Her eyes widen slightly; she spins round and scans the empty platform and the mist. Nobody is
+there. Slow push in on her face as she lowers the phone, jaw tightening. The red tail-lights vanish.
+Cut to black.
+
+AUDIO: Van engine fading away, phone vibration, the Agent's filtered phone voice, then near
+silence with just dripping water and one distant train horn. The strings stop dead on the cut.
+```
+
+## Tips for this scene
+- The van is the new link between clips: "white Tempo Traveller, fully tinted windows, mud-covered
+  number plate". Describe it the same way in both clips.
+- If the phone screen comes out with garbled text, add "phone screen not visible".
