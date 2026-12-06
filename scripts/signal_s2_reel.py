@@ -116,7 +116,8 @@ class Renderer(fin.Renderer):
     def fit_frame(self, t):
         s = self.s
         k = eng.ease(t / self.d)
-        z = 1.0 + .07 * k if not s.get("title") else 1.5 - .2 * k
+        z0, z1 = s.get("zoom", (1.5, 1.3) if s.get("title") else (1.0, 1.07))
+        z = z0 + (z1 - z0) * k
         fh, fw = self.fit.shape[:2]
         M = cv2.getRotationMatrix2D((fw / 2, fh / 2), 0, z)
         M[0, 2] += (W - fw) / 2
@@ -133,16 +134,20 @@ class Renderer(fin.Renderer):
         if s.get("rain"):
             m = self.rain_mask(t, (1, 2), s["rain"])
             a = a * (1 - m) + np.float32([205, 225, 255]) * m
-        if s.get("title") and t > .6:
+        caps = s.get("captions", (("COMING SOON", 84, (240, 240, 245)), ("THE 3:17 SIGNAL  ·  SEASON 2", 38, (230, 45, 50)))
+                    if s.get("title") else None)
+        if caps and t > .6:
             img = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
             d = ImageDraw.Draw(img)
             al_t = min(1, (t - .6) / .5)
-            for txt, size, y, col in (("COMING SOON", 84, H * .69, (240, 240, 245)), ("THE 3:17 SIGNAL  ·  SEASON 2", 38, H * .69 + 110, (230, 45, 50))):
+            y = H * .69
+            for txt, size, col in caps:
                 f = ImageFont.truetype(eng.FD + "DejaVuSans-Bold.ttf", size)
                 w = d.textlength(txt, font=f)
                 d.text(((W - w) / 2, y), txt, font=f, fill=tuple(int(c * al_t) for c in col))
+                y += size * 1.3
             a = np.asarray(img).astype(np.float32)
-        a = a * max(0, min(1, t / .1, (self.d - t) / (.6 if s.get("title") else .1)))
+        a = a * max(0, min(1, t / .1, (self.d - t) / s.get("fade_out", .6 if s.get("title") else .1)))
         g = s.get("glitch_in") and t < .22
         return a, g
 
