@@ -425,7 +425,7 @@ def render_audio(path):
     while k < st(15):
         add(k, tone(3000, .02, .07, rel=200), pan=.2)
         k += 1 / rate
-        rate *= 1.07
+        rate = min(rate * 1.07, 8.0)
 
     # per-shot events
     crackle(st(0), .4, .4)
