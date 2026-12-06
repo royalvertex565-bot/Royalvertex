@@ -80,3 +80,14 @@ subtle micro-expressions, believable weight and breathing. 24 fps, 180° shutter
 **S16 (6s), end card:** Black. One second of silence, then the 3-1-7 pulse. **THE 3:17 SIGNAL**, then **SEASON 2**, then **TO BE CONTINUED...**
 
 **Sound for the episode:** braams and sub hits on the reveals, a ticking clock that speeds up through the facility scenes, rain and thunder outdoors, steel footsteps with echo in the corridor, a two-tone alarm in the red corridor, a distant train horn at the old station, and the 3-1-7 signal tone as the show's motif.
+
+---
+
+## New scene: "The Broadcast" (Episode 5, *Cleaners*)
+
+Inspired by the masked-gang control-room image you sent. The people in that photo look like real actors from an existing drama, so this scene uses our own cast instead.
+
+**B01 (6s), wide shot, slow push-in:** A TV broadcast control room at night. Walls of monitors show fires, test patterns and CCTV feeds, each labelled with a channel code. Kai stands at the mixing desk in the centre, hands half-raised, a fresh cut on his cheekbone. Behind him, a dozen figures in dark purple hooded robes wear ornate carved masks (demon, fox, bird) and hold rifles low. Cold blue monitor light from the front, magenta rim light behind. *Ref for Kai: kai-closeup.jpg*
+**B02 (4s), close-up:** Kai's eyes flick to one monitor: the OBSERVATION COUNTER feed reads **5 / 8**.
+**B03 (5s), medium shot:** Behind the masked line, Vera calmly lowers a horned mask from her face. She has been with them all along.
+**B04 (4s), insert:** A masked figure presses a red key on the desk. Every monitor in the room flips to the same image, a glowing white triangle, and the clock reads **3:17**.
